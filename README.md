@@ -1,2 +1,2 @@
 # Grad-project-
-This site tells the user about the counties in Africa. Their foods, dressing and lifestyle.
+This is an E- learning site. 
